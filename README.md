@@ -190,17 +190,10 @@ Netflix-Data-Analysis/
 
 ---
 
-## 🔗 Repository Link
-
-**GitHub:** [https://github.com/Jainriddham/Netflix-Data-Analysis](https://github.com/Jainriddham/Netflix-Data-Cleaning-Analysis/blob/main/README.md)
-
----
 
 ## 👨‍💻 Author
 
-**Riddham Jain**
-📍 Data Analyst | B.Tech – Mechanical Engineering, MIT Manipal
-📫 [LinkedIn](https://www.linkedin.com/in/ridjain29/) | [Portfolio](https://codebasics.io/portfolio/Riddham-Jain)
+**Sravani Ginamoni**
 
 ---
 
